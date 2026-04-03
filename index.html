@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Barbearia Sloow</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:black;
+color:white;
+font-family:Poppins;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo{
+font-family:"Bebas Neue";
+font-size:34px;
+letter-spacing:2px;
+}
+
+.btn{
+background:white;
+color:black;
+padding:12px 26px;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+opacity:0.85;
+}
+
+/* HERO */
+
+.hero{
+height:85vh;
+background:url("https://images.unsplash.com/photo-1621605815971-fbc98d665033") center/cover;
+display:flex;
+align-items:center;
+}
+
+.hero-overlay{
+background:rgba(0,0,0,0.7);
+width:100%;
+padding:80px 20px;
+}
+
+.hero h1{
+font-family:"Bebas Neue";
+font-size:70px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+color:#ccc;
+}
+
+/* CONTADOR */
+
+.numbers{
+background:#0b0b0b;
+padding:60px 20px;
+text-align:center;
+}
+
+.numbers-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:40px;
+}
+
+.numbers h2{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.numbers p{
+color:#aaa;
+}
+
+/* SERVIÇOS */
+
+.services{
+padding:80px 20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#0f0f0f;
+padding:30px;
+border-radius:8px;
+text-align:center;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* GALERIA */
+
+.gallery{
+padding:80px 20px;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:8px;
+}
+
+/* CTA */
+
+.cta{
+background:white;
+color:black;
+text-align:center;
+padding:70px 20px;
+}
+
+.cta h2{
+font-size:36px;
+margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+color:#777;
+background:#050505;
+}
+
+/* BOTÃO WHATSAPP */
+
+.whatsapp-float{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+text-decoration:none;
+box-shadow:0 0 15px rgba(0,0,0,0.5);
+z-index:999;
+transition:0.3s;
+}
+
+.whatsapp-float:hover{
+transform:scale(1.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<div class="logo">
+BARBER SLOOW
+</div>
+
+<a class="btn" href="https://wa.me/5541991350569?text=Olá!%20Vim%20pelo%20site%20da%20Barbearia%20Sloow%20e%20quero%20agendar%20um%20horário." target="_blank">
+AGENDAR
+</a>
+
+</header>
+
+</div>
+
+<section class="hero">
+
+<div class="hero-overlay">
+
+<div class="container">
+
+<h1>No Rush.<br>Just Precision.</h1>
+
+<p>Cortes modernos e atendimento de respeito.</p>
+
+<a class="btn" href="https://wa.me/5541991350569?text=Olá!%20Vim%20pelo%20site%20da%20Barbearia%20Sloow%20e%20quero%20agendar%20um%20horário." target="_blank">
+AGENDAR PELO WHATSAPP
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="numbers">
+
+<div class="container numbers-grid">
+
+<div>
+<h2>+1500</h2>
+<p>Cortes realizados</p>
+</div>
+
+<div>
+<h2>500+</h2>
+<p>Clientes satisfeitos</p>
+</div>
+
+<div>
+<h2>5⭐</h2>
+<p>Avaliação dos clientes</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="services">
+
+<div class="container">
+
+<div class="grid">
+
+<div class="card">
+<h3>CORTE</h3>
+<p>Corte moderno com acabamento profissional.</p>
+</div>
+
+<div class="card">
+<h3>BARBA</h3>
+<p>Barba alinhada com técnica e precisão.</p>
+</div>
+
+<div class="card">
+<h3>CORTE + BARBA</h3>
+<p>Visual completo para quem quer presença.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="gallery">
+
+<div class="container">
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1622288432450-277d0fef5ed6">
+<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1">
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>AGENDE SEU HORÁRIO</h2>
+
+<a class="btn" href="https://wa.me/5541991350569?text=Olá!%20Vim%20pelo%20site%20da%20Barbearia%20Sloow%20e%20quero%20agendar%20um%20horário." target="_blank">
+FALAR NO WHATSAPP
+</a>
+
+</section>
+
+<footer>
+
+Barbearia Sloow • Pedro Zavask 972
+
+</footer>
+
+<a href="https://wa.me/5541991350569?text=Olá!%20Vim%20pelo%20site%20da%20Barbearia%20Sloow%20e%20quero%20agendar%20um%20horário." class="whatsapp-float" target="_blank">
+💬
+</a>
+
+</body>
+</html>
